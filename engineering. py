@@ -1,0 +1,28 @@
+# Module 02 - Prompt Engineering & AI Productivity
+
+# 1. Zero-shot vs Few-shot
+print("ZERO-SHOT: Classify 'I love this product' -> Positive")
+print("FEW-SHOT: Example: 'Great service' -> Positive, 'Very bad' -> Negative")
+print("Now classify: 'I love this product' -> Positive")
+
+# 2. Role + Context + Instructions + Constraints
+prompt = """
+Role: Expert HR assistant
+Context: Applying for Generative AI Intern role
+Instructions: Write a professional email
+Constraints: Under 100 words, polite tone
+"""
+print(prompt)
+
+# 3. JSON Output
+print('JSON Output: {"skill": "Prompt Engineering", "level": "Beginner"}')
+
+# 4. Summarization
+print("Summarization: Generative AI creates text, image and code.")
+
+# 5. Classification
+print("Classification: 'I need help with my order' -> Support")
+
+# 6. AI Productivity
+print("AI Productivity: Summarization, Email, Resume, Coding & Debugging")
+print("Conclusion: Good prompt = Good output")
