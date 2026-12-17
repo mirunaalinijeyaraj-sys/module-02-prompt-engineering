@@ -1,0 +1,15 @@
+# Module 02 - Prompt Engineering & AI Productivity
+
+## What I Learned
+- Zero-shot vs Few-shot prompting
+- Role + Context + Instructions + Constraints
+- JSON output, Summarization, Classification
+- AI Productivity - email, resume, coding, debugging
+
+## Tools Used
+- Google Colab
+- GitHub
+- ChatGPT / Meta AI
+
+## Conclusion
+Good prompt = Good output. Clear role, context and instructions give better AI results.
